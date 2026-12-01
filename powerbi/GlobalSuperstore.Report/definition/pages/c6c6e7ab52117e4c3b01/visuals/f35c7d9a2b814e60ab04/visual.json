@@ -27,7 +27,7 @@
                 }
               },
               "queryRef": "Measures (2).Geo Insight Scale & Return",
-              "nativeQueryRef": "Largest Market"
+              "nativeQueryRef": "Sales & Profit Share"
             }
           ]
         }
@@ -109,7 +109,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Largest Market'"
+                  "Value": "'Sales & Profit Share'"
                 }
               }
             },

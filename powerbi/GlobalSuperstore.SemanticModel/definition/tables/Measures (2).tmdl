@@ -796,9 +796,9 @@ table 'Measures (2)'
 			    ISBLANK([Geo Sales]),
 			    "No data for the selected period.",
 			    "Loss-making countries: "
-			        & FORMAT([Geo Loss-Making Countries], "#,0")
+			        & FORMAT([Geo Loss-Making Countries], "#,0", "en-US")
 			        & " of "
-			        & FORMAT([Geo Active Countries], "#,0")
+			        & FORMAT([Geo Active Countries], "#,0", "en-US")
 			        & " active"
 			)
 		displayFolder: Market Performance\Display
@@ -808,11 +808,11 @@ table 'Measures (2)'
 		displayFolder: Market Performance\Display
 		lineageTag: 830d011e-fa6a-416a-b366-7ad99dc40493
 
-	measure 'Geo Coverage Positive Count' = IF(NOT ISBLANK([Geo Sales]) && [Geo Loss-Making Countries] > 0, FORMAT([Geo Loss-Making Countries], "#,0"), "")
+	measure 'Geo Coverage Positive Count' = IF(NOT ISBLANK([Geo Sales]) && [Geo Loss-Making Countries] > 0, FORMAT([Geo Loss-Making Countries], "#,0", "en-US"), "")
 		displayFolder: Market Performance\Display
 		lineageTag: 4202e6c7-ac33-42d1-9bae-993badc0a620
 
-	measure 'Geo Coverage Suffix' = IF(ISBLANK([Geo Sales]), "", IF([Geo Loss-Making Countries] = 0, "0", "") & " of " & FORMAT([Geo Active Countries], "#,0") & " active")
+	measure 'Geo Coverage Suffix' = IF(ISBLANK([Geo Sales]), "", IF([Geo Loss-Making Countries] = 0, "0", "") & " of " & FORMAT([Geo Active Countries], "#,0", "en-US") & " active")
 		displayFolder: Market Performance\Display
 		lineageTag: 9ec17ae9-91fd-4036-8c77-ea461dd3e891
 
@@ -1102,7 +1102,7 @@ table 'Measures (2)'
 		displayFolder: Customer Portfolio\PY
 		lineageTag: ca2dc4d4-9ae1-4108-8221-670f1f4e840d
 
-	measure 'Cust Customers YoY Label' = VAR Y=[Cust Customers YoY %] RETURN IF(ISBLANK(Y),"unavailable",FORMAT(Y,"+0.00%;-0.00%;0.00%"))
+	measure 'Cust Customers YoY Label' = VAR Y=[Cust Customers YoY %] RETURN IF(ISBLANK(Y),"unavailable",FORMAT(Y,"+0.00%;-0.00%;0.00%","en-US"))
 		displayFolder: Customer Portfolio\PY
 		lineageTag: 70c4910d-2961-4746-b6da-fc4b53325f62
 
@@ -1133,7 +1133,7 @@ table 'Measures (2)'
 		displayFolder: Customer Portfolio\PY
 		lineageTag: bf0b476d-532f-4125-ae8a-b23a8ea1c6fd
 
-	measure 'Cust Profit per Customer Δ PY Label' = VAR D=[Cust Profit per Customer Δ PY] RETURN IF(ISBLANK(D),"unavailable",FORMAT(D,"+#,0.00;-#,0.00;0.00"))
+	measure 'Cust Profit per Customer Δ PY Label' = VAR D=[Cust Profit per Customer Δ PY] RETURN IF(ISBLANK(D),"unavailable",FORMAT(D,"+#,0.00;-#,0.00;0.00","en-US"))
 		displayFolder: Customer Portfolio\PY
 		lineageTag: 9444e8b5-5071-4327-b1f9-c05d7daf6538
 
