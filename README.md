@@ -257,6 +257,7 @@ Six hidden tooltip pages add details on hover.
 **Radik** — data analyst.
 
 - GitHub: [Rad99-max](https://github.com/Rad99-max)
+- FL.ru: [radikamirov63](https://www.fl.ru/users/radikamirov63/)
 
 ## License
 

@@ -257,6 +257,7 @@ erDiagram
 **Radik** — аналитик данных.
 
 - GitHub: [Rad99-max](https://github.com/Rad99-max)
+- FL.ru: [radikamirov63](https://www.fl.ru/users/radikamirov63/)
 
 ## Лицензия
 
