@@ -205,13 +205,25 @@ table 'Measures (2)'
 			            'dwh dim_date'[calendar_quarter], ASC
 			        ) & " "
 			    )
-			VAR PeriodText =
-			    IF(
+			VAR YearText =
+			    SWITCH(
+			        TRUE(),
 			        YearCount = 1,
-			        QuarterText & FORMAT(MinYear, "0", "en-US"),
-			        FORMAT(MinYear, "0", "en-US")
-			            & "–" & FORMAT(MaxYear, "0", "en-US")
+			            FORMAT(MinYear, "0", "en-US"),
+			        MaxYear - MinYear + 1 = YearCount,
+			            FORMAT(MinYear, "0", "en-US")
+			                & "–" & FORMAT(MaxYear, "0", "en-US"),
+			        CONCATENATEX(
+			            SelectedYears,
+			            FORMAT('dwh dim_date'[calendar_year], "0", "en-US"),
+			            ", ",
+			            'dwh dim_date'[calendar_year], ASC
+			        )
 			    )
+			VAR PeriodText =
+			    QuarterText
+			        & IF(YearCount > 1 && QuarterText <> "", "of ", "")
+			        & YearText
 			RETURN
 			    IF(
 			        YearCount = 0,

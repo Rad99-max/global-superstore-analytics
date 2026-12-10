@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "c13a0e2b6f78412b9d02",
   "position": {
     "x": 96,
     "y": 356,
-    "width": 648,
-    "height": 28,
     "z": 31000,
+    "height": 28,
+    "width": 648,
     "tabOrder": 31000
   },
   "visual": {
@@ -26,8 +26,7 @@
                       "color": "#242424"
                     }
                   }
-                ],
-                "horizontalTextAlignment": "left"
+                ]
               }
             ]
           }

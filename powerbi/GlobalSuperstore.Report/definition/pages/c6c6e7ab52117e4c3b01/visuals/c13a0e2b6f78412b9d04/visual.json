@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "c13a0e2b6f78412b9d04",
   "position": {
     "x": 96,
     "y": 412,
-    "width": 648,
-    "height": 248,
     "z": 31000,
+    "height": 248,
+    "width": 648,
     "tabOrder": 31000
   },
   "visual": {
@@ -28,28 +28,8 @@
               },
               "queryRef": "dwh dim_geography.country",
               "nativeQueryRef": "Country",
-              "displayName": "Country",
-              "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Measures (2)"
-                    }
-                  },
-                  "Property": "Geo Profit"
-                }
-              },
-              "queryRef": "Measures (2).Geo Profit",
-              "nativeQueryRef": "Net Profit (USD)",
-              "displayName": "Net Profit (USD)",
-              "format": "#,0.00;-#,0.00;0.00"
+              "active": true,
+              "displayName": "Country"
             }
           ]
         },
@@ -95,22 +75,6 @@
                       "Entity": "Measures (2)"
                     }
                   },
-                  "Property": "Geo Unprofitable Order Rate"
-                }
-              },
-              "queryRef": "Measures (2).Geo Unprofitable Order Rate",
-              "nativeQueryRef": "Unprofitable Order Rate",
-              "displayName": "Unprofitable Order Rate",
-              "format": "0.00%"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Measures (2)"
-                    }
-                  },
                   "Property": "Geo Orders"
                 }
               },
@@ -143,6 +107,22 @@
                       "Entity": "Measures (2)"
                     }
                   },
+                  "Property": "Geo Unprofitable Order Rate"
+                }
+              },
+              "queryRef": "Measures (2).Geo Unprofitable Order Rate",
+              "nativeQueryRef": "Unprofitable Order Rate",
+              "displayName": "Unprofitable Order Rate",
+              "format": "0.00%"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures (2)"
+                    }
+                  },
                   "Property": "Geo Profit Change vs PY"
                 }
               },
@@ -166,6 +146,26 @@
               "nativeQueryRef": "Share of Country Net Loss",
               "displayName": "Share of Country Net Loss",
               "format": "0.00%"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures (2)"
+                    }
+                  },
+                  "Property": "Geo Profit"
+                }
+              },
+              "queryRef": "Measures (2).Geo Profit",
+              "nativeQueryRef": "Net Profit (USD)",
+              "displayName": "Net Profit (USD)",
+              "format": "#,0.00;-#,0.00;0.00"
             }
           ]
         }
@@ -746,7 +746,6 @@
           }
         },
         "type": "Advanced",
-        "howCreated": "User",
         "filter": {
           "Version": 2,
           "From": [
@@ -780,7 +779,8 @@
               }
             }
           ]
-        }
+        },
+        "howCreated": "User"
       }
     ]
   }
