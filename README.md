@@ -137,7 +137,7 @@ Answers: which categories and sub-categories lose profit and how much of it come
 
 Answers: how is profit distributed across customers? Customers, unprofitable customers, profit per customer; customer size bands (share of customers vs share of profit); profit trend of profitable and unprofitable customer cohorts; new vs returning customers by segment.
 
-Six hidden tooltip pages add details on hover.
+Eight hidden tooltip pages add details on hover.
 
 ## Report design principles
 
@@ -240,7 +240,7 @@ Six hidden tooltip pages add details on hover.
 - **No CI or separate automated tests.** Checks are built into the Python loader and SQL scripts.
 - **Dataset.** A training dataset, likely synthetic, ending in 2015. It has no inventory, price list or product lifecycle data, so the reasons for discounts cannot be determined.
 - **Model scope.** Quantity is not in the MART tables; the People sheet is not used in the report; the customer and product marts have no geography, so customer × country and product × country links are documented as analysis results in [docs/readme_findings.md](docs/readme_findings.md), not shown in the report.
-- **Customer identity.** The same buyer has a separate Customer ID in each country, so a "new" customer may be a known buyer in another country.
+- **Customer identity.** A customer in this project is a Customer ID. Each ID belongs to one country, and 17,415 IDs share 796 customer names. New / Returning and Retention are therefore counted per ID within a country, not per person: a "new" customer may be a known name from another country.
 
 ## Further documentation
 

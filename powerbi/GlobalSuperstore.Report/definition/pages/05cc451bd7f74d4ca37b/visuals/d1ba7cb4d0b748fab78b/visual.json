@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "d1ba7cb4d0b748fab78b",
   "position": {
     "x": 96,
     "y": 28,
-    "z": 1200,
+    "z": 6000,
     "height": 20,
     "width": 100,
-    "tabOrder": 1200
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -28,8 +28,8 @@
               },
               "queryRef": "Measures (2).Line Profitable Profit",
               "nativeQueryRef": "Profit",
-              "format": "#,0.00",
-              "displayName": "Profit"
+              "displayName": "Profit",
+              "format": "#,0.00"
             }
           ]
         }

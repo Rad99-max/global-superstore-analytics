@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "c7e2a9f4b1d34e58a609",
   "position": {
     "x": 1415,
     "y": 200,
-    "width": 425,
+    "z": 8000,
     "height": 120,
-    "z": 11415,
-    "tabOrder": 11415
+    "width": 425,
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -28,8 +28,8 @@
               },
               "queryRef": "Measures (2).Cust Net Loss in Unprofitable Customers",
               "nativeQueryRef": "Net Loss in Unprofitable Customers",
-              "format": "#,0.00",
-              "displayName": "Net Loss in Unprofitable Customers"
+              "displayName": "Net Loss in Unprofitable Customers",
+              "format": "#,0.00"
             }
           ]
         }
@@ -291,6 +291,7 @@
                         {
                           "Condition": {
                             "Comparison": {
+                              "ComparisonKind": 3,
                               "Left": {
                                 "Measure": {
                                   "Expression": {
@@ -305,8 +306,7 @@
                                 "Literal": {
                                   "Value": "0D"
                                 }
-                              },
-                              "ComparisonKind": 3
+                              }
                             }
                           },
                           "Value": {
@@ -505,7 +505,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -513,6 +513,20 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "type": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Canvas'"
+                }
+              }
+            },
+            "section": {
+              "expr": {
+                "Literal": {
+                  "Value": "'a9d3f1b5c7e24608b200'"
                 }
               }
             }

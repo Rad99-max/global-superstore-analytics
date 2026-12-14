@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "c7e2a9f4b1d34e58a619",
   "position": {
     "x": 96,
     "y": 412,
-    "z": 31000,
+    "z": 12000,
     "height": 280,
     "width": 1024,
-    "tabOrder": 31000
+    "tabOrder": 12000
   },
   "visual": {
     "visualType": "clusteredColumnChart",
@@ -28,44 +28,8 @@
               },
               "queryRef": "Customer Size Band.Band",
               "nativeQueryRef": "Band",
-              "displayName": "Band",
-              "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Measures (2)"
-                    }
-                  },
-                  "Property": "Cust Band Customers Share %"
-                }
-              },
-              "queryRef": "Measures (2).Cust Band Customers Share %",
-              "nativeQueryRef": "Share of customers",
-              "displayName": "Share of customers",
-              "format": "0.00%;-0.00%;0.00%"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Measures (2)"
-                    }
-                  },
-                  "Property": "Cust Band Profit Share %"
-                }
-              },
-              "queryRef": "Measures (2).Cust Band Profit Share %",
-              "nativeQueryRef": "Share of profit",
-              "displayName": "Share of profit",
-              "format": "0.00%;-0.00%;0.00%"
+              "active": true,
+              "displayName": "Band"
             }
           ]
         },
@@ -149,6 +113,42 @@
               "queryRef": "Measures (2).Cust Band Unprofitable Customers %",
               "nativeQueryRef": "Unprofitable customers %",
               "displayName": "Unprofitable customers %",
+              "format": "0.00%;-0.00%;0.00%"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures (2)"
+                    }
+                  },
+                  "Property": "Cust Band Customers Share %"
+                }
+              },
+              "queryRef": "Measures (2).Cust Band Customers Share %",
+              "nativeQueryRef": "Share of customers",
+              "displayName": "Share of customers",
+              "format": "0.00%;-0.00%;0.00%"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures (2)"
+                    }
+                  },
+                  "Property": "Cust Band Profit Share %"
+                }
+              },
+              "queryRef": "Measures (2).Cust Band Profit Share %",
+              "nativeQueryRef": "Share of profit",
+              "displayName": "Share of profit",
               "format": "0.00%;-0.00%;0.00%"
             }
           ]

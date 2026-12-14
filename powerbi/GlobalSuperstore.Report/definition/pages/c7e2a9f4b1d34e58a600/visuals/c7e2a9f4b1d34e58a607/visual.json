@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "c7e2a9f4b1d34e58a607",
   "position": {
     "x": 525,
     "y": 200,
-    "width": 425,
+    "z": 6000,
     "height": 120,
-    "z": 10525,
-    "tabOrder": 10525
+    "width": 425,
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -28,8 +28,8 @@
               },
               "queryRef": "Measures (2).Cust Unprofitable Customers",
               "nativeQueryRef": "Unprofitable Customers",
-              "format": "#,0",
-              "displayName": "Unprofitable Customers"
+              "displayName": "Unprofitable Customers",
+              "format": "#,0"
             }
           ]
         }

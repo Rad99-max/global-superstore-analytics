@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "59fa61b0a46738660144",
   "position": {
     "x": 970,
     "y": 200,
-    "width": 425,
+    "z": 7000,
     "height": 120,
-    "z": 10970,
-    "tabOrder": 10970
+    "width": 425,
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -28,8 +28,8 @@
               },
               "queryRef": "Measures (2).Prod Profit Margin",
               "nativeQueryRef": "Profit Margin",
-              "format": "0.00%",
-              "displayName": "Profit Margin"
+              "displayName": "Profit Margin",
+              "format": "0.00%"
             }
           ]
         }
@@ -326,6 +326,7 @@
                         {
                           "Condition": {
                             "Comparison": {
+                              "ComparisonKind": 3,
                               "Left": {
                                 "Measure": {
                                   "Expression": {
@@ -340,8 +341,7 @@
                                 "Literal": {
                                   "Value": "0D"
                                 }
-                              },
-                              "ComparisonKind": 3
+                              }
                             }
                           },
                           "Value": {
@@ -503,6 +503,7 @@
                         {
                           "Condition": {
                             "Comparison": {
+                              "ComparisonKind": 3,
                               "Left": {
                                 "Measure": {
                                   "Expression": {
@@ -517,8 +518,7 @@
                                 "Literal": {
                                   "Value": "0D"
                                 }
-                              },
-                              "ComparisonKind": 3
+                              }
                             }
                           },
                           "Value": {

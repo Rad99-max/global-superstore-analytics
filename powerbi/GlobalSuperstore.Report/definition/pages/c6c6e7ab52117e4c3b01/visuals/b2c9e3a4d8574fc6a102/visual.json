@@ -1,32 +1,29 @@
 {
-  "position": {
-    "width": 409,
-    "y": 286,
-    "z": 23000,
-    "x": 1423,
-    "tabOrder": 23000,
-    "height": 28
-  },
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "b2c9e3a4d8574fc6a102",
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "position": {
+    "x": 1423,
+    "y": 286,
+    "z": 14000,
+    "height": 28,
+    "width": 409,
+    "tabOrder": 14000
+  },
   "visual": {
-    "drillFilterOtherVisuals": true,
+    "visualType": "textbox",
     "objects": {
       "values": [
         {
-          "selector": {
-            "id": "Coverage 0"
-          },
           "properties": {
             "expr": {
               "expr": {
                 "Min": {
-                  "IncludeAllTypes": 1,
                   "Expression": {
                     "Column": {
                       "Expression": {
                         "Subquery": {
                           "Query": {
+                            "Version": 2,
                             "From": [
                               {
                                 "Name": "m",
@@ -36,7 +33,6 @@
                             ],
                             "Select": [
                               {
-                                "Name": "Geo Coverage Prefix",
                                 "Measure": {
                                   "Expression": {
                                     "SourceRef": {
@@ -44,35 +40,36 @@
                                     }
                                   },
                                   "Property": "Geo Coverage Prefix"
-                                }
+                                },
+                                "Name": "Geo Coverage Prefix"
                               }
-                            ],
-                            "Version": 2
+                            ]
                           }
                         }
                       },
                       "Property": "Geo Coverage Prefix"
                     }
-                  }
+                  },
+                  "IncludeAllTypes": 1
                 }
               }
             }
+          },
+          "selector": {
+            "id": "Coverage 0"
           }
         },
         {
-          "selector": {
-            "id": "Coverage 1"
-          },
           "properties": {
             "expr": {
               "expr": {
                 "Min": {
-                  "IncludeAllTypes": 1,
                   "Expression": {
                     "Column": {
                       "Expression": {
                         "Subquery": {
                           "Query": {
+                            "Version": 2,
                             "From": [
                               {
                                 "Name": "m",
@@ -82,7 +79,6 @@
                             ],
                             "Select": [
                               {
-                                "Name": "Geo Coverage Positive Count",
                                 "Measure": {
                                   "Expression": {
                                     "SourceRef": {
@@ -90,35 +86,36 @@
                                     }
                                   },
                                   "Property": "Geo Coverage Positive Count"
-                                }
+                                },
+                                "Name": "Geo Coverage Positive Count"
                               }
-                            ],
-                            "Version": 2
+                            ]
                           }
                         }
                       },
                       "Property": "Geo Coverage Positive Count"
                     }
-                  }
+                  },
+                  "IncludeAllTypes": 1
                 }
               }
             }
+          },
+          "selector": {
+            "id": "Coverage 1"
           }
         },
         {
-          "selector": {
-            "id": "Coverage 2"
-          },
           "properties": {
             "expr": {
               "expr": {
                 "Min": {
-                  "IncludeAllTypes": 1,
                   "Expression": {
                     "Column": {
                       "Expression": {
                         "Subquery": {
                           "Query": {
+                            "Version": 2,
                             "From": [
                               {
                                 "Name": "m",
@@ -128,7 +125,6 @@
                             ],
                             "Select": [
                               {
-                                "Name": "Geo Coverage Suffix",
                                 "Measure": {
                                   "Expression": {
                                     "SourceRef": {
@@ -136,19 +132,23 @@
                                     }
                                   },
                                   "Property": "Geo Coverage Suffix"
-                                }
+                                },
+                                "Name": "Geo Coverage Suffix"
                               }
-                            ],
-                            "Version": 2
+                            ]
                           }
                         }
                       },
                       "Property": "Geo Coverage Suffix"
                     }
-                  }
+                  },
+                  "IncludeAllTypes": 1
                 }
               }
             }
+          },
+          "selector": {
+            "id": "Coverage 2"
           }
         }
       ],
@@ -157,14 +157,8 @@
           "properties": {
             "paragraphs": [
               {
-                "horizontalTextAlignment": "center",
                 "textRuns": [
                   {
-                    "textStyle": {
-                      "color": "#60666D",
-                      "fontFamily": "Segoe UI",
-                      "fontSize": "12pt"
-                    },
                     "value": {
                       "selector": {
                         "id": "Coverage 0"
@@ -173,14 +167,14 @@
                         "objectName": "values",
                         "propertyName": "expr"
                       }
+                    },
+                    "textStyle": {
+                      "color": "#60666D",
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12pt"
                     }
                   },
                   {
-                    "textStyle": {
-                      "color": "#B42332",
-                      "fontFamily": "Segoe UI",
-                      "fontSize": "12pt"
-                    },
                     "value": {
                       "selector": {
                         "id": "Coverage 1"
@@ -189,14 +183,14 @@
                         "objectName": "values",
                         "propertyName": "expr"
                       }
+                    },
+                    "textStyle": {
+                      "color": "#B42332",
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12pt"
                     }
                   },
                   {
-                    "textStyle": {
-                      "color": "#60666D",
-                      "fontFamily": "Segoe UI",
-                      "fontSize": "12pt"
-                    },
                     "value": {
                       "selector": {
                         "id": "Coverage 2"
@@ -205,9 +199,15 @@
                         "objectName": "values",
                         "propertyName": "expr"
                       }
+                    },
+                    "textStyle": {
+                      "color": "#60666D",
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12pt"
                     }
                   }
-                ]
+                ],
+                "horizontalTextAlignment": "center"
               }
             ]
           }
@@ -294,6 +294,6 @@
         }
       ]
     },
-    "visualType": "textbox"
+    "drillFilterOtherVisuals": true
   }
 }

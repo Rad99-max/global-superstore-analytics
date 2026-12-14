@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "c087937d5eb32ef0eb67",
   "position": {
     "x": 1415,
     "y": 200,
-    "width": 425,
+    "z": 10000,
     "height": 120,
-    "z": 11415,
-    "tabOrder": 11415
+    "width": 425,
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -28,8 +28,8 @@
               },
               "queryRef": "Measures (2).Geo Net Loss in Loss-Making Countries",
               "nativeQueryRef": "Net Loss in Loss-Making Countries",
-              "format": "#,0.00",
-              "displayName": "Net Loss in Loss-Making Countries"
+              "displayName": "Net Loss in Loss-Making Countries",
+              "format": "#,0.00"
             }
           ]
         }
@@ -319,6 +319,7 @@
                         {
                           "Condition": {
                             "Comparison": {
+                              "ComparisonKind": 3,
                               "Left": {
                                 "Measure": {
                                   "Expression": {
@@ -333,8 +334,7 @@
                                 "Literal": {
                                   "Value": "0D"
                                 }
-                              },
-                              "ComparisonKind": 3
+                              }
                             }
                           },
                           "Value": {

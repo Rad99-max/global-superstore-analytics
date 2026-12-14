@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "d3f8df154cf006c2a487",
   "position": {
     "x": 96,
     "y": 776,
-    "width": 500,
+    "z": 12000,
     "height": 240,
-    "z": 21000,
-    "tabOrder": 21000
+    "width": 500,
+    "tabOrder": 12000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -28,28 +28,8 @@
               },
               "queryRef": "dwh dim_geography.market",
               "nativeQueryRef": "Market",
-              "displayName": "Market",
-              "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Measures (2)"
-                    }
-                  },
-                  "Property": "Geo Sales"
-                }
-              },
-              "queryRef": "Measures (2).Geo Sales",
-              "nativeQueryRef": "Sales by Market",
-              "displayName": "Sales by Market",
-              "format": "#,0.00;-#,0.00;0.00"
+              "active": true,
+              "displayName": "Market"
             }
           ]
         },
@@ -118,6 +98,26 @@
               "nativeQueryRef": "Unprofitable Order Rate",
               "displayName": "Unprofitable Order Rate",
               "format": "0.00%"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures (2)"
+                    }
+                  },
+                  "Property": "Geo Sales"
+                }
+              },
+              "queryRef": "Measures (2).Geo Sales",
+              "nativeQueryRef": "Sales by Market",
+              "displayName": "Sales by Market",
+              "format": "#,0.00;-#,0.00;0.00"
             }
           ]
         }

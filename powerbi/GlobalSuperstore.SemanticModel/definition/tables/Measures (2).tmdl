@@ -1457,6 +1457,27 @@ table 'Measures (2)'
 		formatString: #,0.00
 		lineageTag: f75dabb4-57e2-4e0d-b100-322d88bc5680
 
+	measure 'Prod Products Sold' = DISTINCTCOUNT('mart product_monthly'[product_key])
+		formatString: #,0
+		displayFolder: Product Portfolio\Loss
+		lineageTag: a898d8de-db73-4d54-a48d-d07d6745a589
+
+	measure 'Prod Loss-Making Products Label' =
+			VAR Sold = [Prod Products Sold]
+			VAR Loss = [Prod Loss-Making Products]
+			RETURN IF(Sold > 0, "Loss-making products: " & FORMAT(Loss, "#,0", "en-US") & " of " & FORMAT(Sold, "#,0", "en-US") & " products sold · " & FORMAT(DIVIDE(Loss, Sold), "0.0%", "en-US"))
+		displayFolder: Product Portfolio\Loss
+		lineageTag: 7cc33147-dedf-41c8-b34a-d2833e97bbf5
+
+	measure 'Prod Tooltip Row Title' = SWITCH(TRUE(), HASONEVALUE('dwh dim_product'[sub_category]), VALUES('dwh dim_product'[sub_category]), HASONEVALUE('dwh dim_product'[category]), VALUES('dwh dim_product'[category]), "Total")
+		displayFolder: Product Portfolio\Loss
+		lineageTag: 1e11448d-8923-496e-8b2b-a226cb376fe7
+
+	measure 'Cust Profit in Profitable Customers' = IF(ISBLANK([Cust Sales]),BLANK(),COALESCE(SUMX(FILTER(VALUES('dwh dim_customer'[customer_key]),[Cust Profit]>0),[Cust Profit]),0))
+		formatString: #,0.00;-#,0.00;0.00
+		displayFolder: Customer Portfolio\Loss
+		lineageTag: 26a52e24-f12c-4d00-9054-d757ef72cde6
+
 	column _placeholder
 		dataType: int64
 		isHidden

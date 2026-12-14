@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "e1f3a5c7b9d24f80c004",
   "position": {
     "x": 96,
     "y": 796,
-    "z": 38000,
+    "z": 25000,
     "height": 224,
     "width": 1024,
-    "tabOrder": 38000
+    "tabOrder": 25000
   },
   "visual": {
     "visualType": "columnChart",
@@ -28,8 +28,28 @@
               },
               "queryRef": "dwh dim_product.sub_category",
               "nativeQueryRef": "Sub-Category",
-              "displayName": "Sub-Category",
-              "active": true
+              "active": true,
+              "displayName": "Sub-Category"
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures (2)"
+                    }
+                  },
+                  "Property": "Prod Profit"
+                }
+              },
+              "queryRef": "Measures (2).Prod Profit",
+              "nativeQueryRef": "Profit (USD)",
+              "displayName": "Profit (USD)",
+              "format": "#,0.00;-#,0.00;0.00"
             }
           ]
         },
@@ -65,26 +85,6 @@
               "queryRef": "Measures (2).Prod Profit 30%+",
               "nativeQueryRef": "Profit at 30%+ Discount (USD)",
               "displayName": "Profit at 30%+ Discount (USD)",
-              "format": "#,0.00;-#,0.00;0.00"
-            }
-          ]
-        },
-        "Tooltips": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Measures (2)"
-                    }
-                  },
-                  "Property": "Prod Profit"
-                }
-              },
-              "queryRef": "Measures (2).Prod Profit",
-              "nativeQueryRef": "Profit (USD)",
-              "displayName": "Profit (USD)",
               "format": "#,0.00;-#,0.00;0.00"
             }
           ]

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "f18c824683cb49428a5e",
   "position": {
     "x": 96,
     "y": 50,
-    "z": 1300,
+    "z": 8000,
     "height": 20,
     "width": 100,
-    "tabOrder": 1300
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -28,8 +28,8 @@
               },
               "queryRef": "Measures (2).Line Loss",
               "nativeQueryRef": "Loss",
-              "format": "#,0.00",
-              "displayName": "Loss"
+              "displayName": "Loss",
+              "format": "#,0.00"
             }
           ]
         }

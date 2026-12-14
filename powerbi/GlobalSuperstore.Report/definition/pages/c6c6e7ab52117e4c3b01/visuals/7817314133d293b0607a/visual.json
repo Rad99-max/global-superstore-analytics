@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "7817314133d293b0607a",
   "position": {
     "x": 620,
     "y": 776,
-    "width": 500,
+    "z": 13000,
     "height": 240,
-    "z": 22000,
-    "tabOrder": 22000
+    "width": 500,
+    "tabOrder": 13000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -28,28 +28,8 @@
               },
               "queryRef": "dwh dim_geography.market",
               "nativeQueryRef": "Market",
-              "displayName": "Market",
-              "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Measures (2)"
-                    }
-                  },
-                  "Property": "Geo Profit"
-                }
-              },
-              "queryRef": "Measures (2).Geo Profit",
-              "nativeQueryRef": "Profit by Market",
-              "displayName": "Profit by Market",
-              "format": "#,0.00;-#,0.00;0.00"
+              "active": true,
+              "displayName": "Market"
             }
           ]
         },
@@ -118,6 +98,26 @@
               "nativeQueryRef": "Unprofitable Order Rate",
               "displayName": "Unprofitable Order Rate",
               "format": "0.00%"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures (2)"
+                    }
+                  },
+                  "Property": "Geo Profit"
+                }
+              },
+              "queryRef": "Measures (2).Geo Profit",
+              "nativeQueryRef": "Profit by Market",
+              "displayName": "Profit by Market",
+              "format": "#,0.00;-#,0.00;0.00"
             }
           ]
         }
@@ -354,6 +354,7 @@
                         {
                           "Condition": {
                             "Comparison": {
+                              "ComparisonKind": 3,
                               "Left": {
                                 "Measure": {
                                   "Expression": {
@@ -368,8 +369,7 @@
                                 "Literal": {
                                   "Value": "0D"
                                 }
-                              },
-                              "ComparisonKind": 3
+                              }
                             }
                           },
                           "Value": {
