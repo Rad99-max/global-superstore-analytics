@@ -107,6 +107,8 @@ The People sheet is loaded into RAW and STAGING only: its regions (Eastern / Wes
 
 The report is saved in PBIP format: the model is stored as TMDL and the report as PBIR (JSON), so every change is visible in Git. Each page has Year and Quarter slicers (plus Market / Region, Category or Segment where relevant), KPI cards with prior-year comparison and a block of neutral text facts.
 
+Eight hidden tooltip pages add details on hover.
+
 ### Executive Overview
 
 ![Executive Overview](docs/img/executive_overview.png)
@@ -136,8 +138,6 @@ Answers: which categories and sub-categories lose profit and how much of it come
 ![Customer Portfolio](docs/img/customer_portfolio.png)
 
 Answers: how is profit distributed across customers? Customers, unprofitable customers, profit per customer; customer size bands (share of customers vs share of profit); profit trend of profitable and unprofitable customer cohorts; new vs returning customers by segment.
-
-Eight hidden tooltip pages add details on hover.
 
 ## Report design principles
 

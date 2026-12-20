@@ -123,7 +123,7 @@
 | Discount Mix vs PY | `a7d41e6c3b2f4d58c905` | `Prod Insight Discount Mix` | заменена 14.11.2026 (была `Prod Insight Assortment`) |
 
 **Loss by Discount** (не зависит от PY, работает и при выборе нескольких лет). Число убыточных продуктов и общий убыток не повторяются — они есть в KPI.
-- 2015: «Loss-making products: 30%+ -159.9K | other discounts -10.7K | no discount +35.5K» / «Sold only with discount: 263 | -56.3K».
+- 2015: «Loss-making products, profit: 30%+ -159.9K | other discounts -10.7K | no discount +35.5K» / «Sold only with discount: 263 | profit -56.3K».
 - 2014: «-147.7K | -6.7K | +37.6K» / «278 | -50.3K» (убыточных продуктов 681).
 - 2015, Category = Furniture: «-73.2K | -11.4K | +13.0K» / «127 | -35.9K» (убыточных продуктов 248).
 
@@ -141,7 +141,7 @@ Scatter, Matrix и Columns фильтруют друг друга при кли�
 
 **Решение 15.11.2026 (отличие от Market Performance):** KPI-карточки и карточки Business Insights реагируют на клики по Scatter, Matrix и Columns, а не только на слайсеры. Так выбранную подкатегорию или категорию удобно сравнивать с итогом. Сейчас это поведение по умолчанию: в `page.json` нет `visualInteractions`. На Market Performance наоборот: Business Insights и KPI получают NoFilter от матрицы и Top 10. Проверено DAX 15.11.2026, 2015, Sub-Category = Tables (как при клике по Tables), тексты читаются нормально:
 - Sub-Category Change: «Profit change vs PY: Tables -16.5K».
-- Loss by Discount: «Loss-making products: 30%+ -42.7K | other discounts -6.2K | no discount +3.6K» / «Sold only with discount: 62 | -30.3K». Сумма −45,3K = `Prod Net Loss in Loss-Making Products` (90 продуктов).
+- Loss by Discount: «Loss-making products, profit: 30%+ -42.7K | other discounts -6.2K | no discount +3.6K» / «Sold only with discount: 62 | profit -30.3K». Сумма −45,3K = `Prod Net Loss in Loss-Making Products` (90 продуктов).
 - Discount Mix vs PY: «30%+ discount: 31.9% of sales (PY 31.9%) | Profit -44.4K (PY -30.6K)» / «Margin excl. 30%+: 8.3% (PY 12.0%)». Совпадает со Scatter (31,9% / 8,3%) и Columns (−44,4K).
 
 ## Новые меры

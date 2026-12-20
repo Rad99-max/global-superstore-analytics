@@ -161,9 +161,11 @@
 
 | Год | New vs Returning | Retention | Discount Loss |
 |---|---|---|---|
-| 2015 | New customers: 4,635 \| Margin 10.6% \| Unprofitable 26.2% / Returning: 2,989 \| Margin 13.2% \| Unprofitable 22.8% | PY customers returned: 1,552 of 6,113 (25.4%) / PY unprofitable 1,513: again 150 \| now profitable 203 \| not returned 1,159 | Unprofitable customers: 30%+ lines -257.3K (93.9% of loss) \| other lines -16.8K / Unprofitable with 30%+ lines: 1,579 \| 30%+ in profitable customers: -7.3K |
-| 2014 | 4,419 \| 11.3% \| 25.5% / 1,694 \| 13.5% \| 22.8% | 1,045 of 4,949 (21.1%) / 1,228: 110 \| 115 \| 1,000 | -211.0K (96.2%) \| -8.4K / 1,273 \| -2.1K |
-| 2012 | «unavailable» | «unavailable» | -145.3K (94.0%) \| -9.3K / 872 \| +0.2K |
+| 2015 | New customers: 4,635 \| Margin 10.6% \| Unprofitable 26.2% / Returning: 2,989 \| Margin 13.2% \| Unprofitable 22.8% | PY customers returned: 1,552 of 6,113 (25.4%) / PY unprofitable 1,513: again 150 \| now profitable 203 \| not returned 1,159 | Unprofitable customers: profit on 30%+ lines -257.3K (93.9% of loss) \| other lines -16.8K / Unprofitable with 30%+ lines: 1,579 \| Profit on 30%+ lines, profitable customers: -7.3K |
+| 2014 | 4,419 \| 11.3% \| 25.5% / 1,694 \| 13.5% \| 22.8% | 1,045 of 4,949 (21.1%) / 1,228: 110 \| 115 \| 1,000 | Unprofitable customers: profit on 30%+ lines -211.0K (96.2% of loss) \| other lines -8.4K / Unprofitable with 30%+ lines: 1,273 \| Profit on 30%+ lines, profitable customers: -2.1K |
+| 2012 | «unavailable» | «unavailable» | Unprofitable customers: profit on 30%+ lines -145.3K (94.0% of loss) \| other lines -9.3K / Unprofitable with 30%+ lines: 872 \| Profit on 30%+ lines, profitable customers: +0.2K |
+
+   - 20.12.2026 в тексте `Cust Insight Discount Loss` явно сказано, что суммы — прибыль: «30%+ lines» → «profit on 30%+ lines», «30%+ in profitable customers» → «Profit on 30%+ lines, profitable customers». Числа и логика не менялись; тексты Discount Loss за 2014 и 2012 выписаны полностью (раньше — только числа). Пользователь проверил в Desktop: карточка в 2 строки.
 
    - `Cust Sales 30%+` / `Cust Profit 30%+` за 2015: 524 714,89 / −264 572,62 (как `Geo * 30%+`); за 2014: 411 335,33 / −213 189,43.
 4a. Business Insights — визуалы: 3 карточки по образцу Product Portfolio (`Cust Insight New vs Returning`, `Cust Insight Retention`, `Cust Insight Discount Loss`). **Под карточкой Retention — сноска со ссылкой на Market Performance:** по проблеме 5 повторную убыточность объясняет страна клиента (решение пользователя 16.11.2026). Проверить, что тексты помещаются в 2 строки.

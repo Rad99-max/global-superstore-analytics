@@ -1045,12 +1045,12 @@ table 'Measures (2)'
 			        TRUE(),
 			        ISBLANK([Prod Sales]), "No data for the selected period.",
 			        LossN = 0, "No loss-making products in the selected period.",
-			        "Loss-making products: 30%+ " & FORMAT(Loss30 / 1000, SignedK, "en-US") & "K"
+			        "Loss-making products, profit: 30%+ " & FORMAT(Loss30 / 1000, SignedK, "en-US") & "K"
 			            & " | other discounts " & FORMAT(LossOther / 1000, SignedK, "en-US") & "K"
 			            & " | no discount " & FORMAT(Loss0 / 1000, SignedK, "en-US") & "K"
 			            & UNICHAR(10)
 			            & "Sold only with discount: " & FORMAT(COUNTROWS(OnlyDisc) + 0, "#,0", "en-US")
-			            & " | " & FORMAT((SUMX(OnlyDisc, [__P]) + 0) / 1000, SignedK, "en-US") & "K"
+			            & " | profit " & FORMAT((SUMX(OnlyDisc, [__P]) + 0) / 1000, SignedK, "en-US") & "K"
 			    )
 		displayFolder: Product Portfolio\Insight
 		lineageTag: f663def4-c406-457c-ac85-4626c4214546
@@ -1225,12 +1225,12 @@ table 'Measures (2)'
 			    SWITCH(TRUE(),
 			        ISBLANK([Cust Sales]), "No data for the selected period.",
 			        COUNTROWS(U) + 0 = 0, "No unprofitable customers in the selected period.",
-			        "Unprofitable customers: 30%+ lines " & FORMAT(Loss30 / 1000, SignedK, "en-US") & "K"
+			        "Unprofitable customers: profit on 30%+ lines " & FORMAT(Loss30 / 1000, SignedK, "en-US") & "K"
 			            & " (" & FORMAT(DIVIDE(Loss30, LossTotal), "0.0%", "en-US") & " of loss)"
 			            & " | other lines " & FORMAT((LossTotal - Loss30) / 1000, SignedK, "en-US") & "K"
 			            & UNICHAR(10)
 			            & "Unprofitable with 30%+ lines: " & FORMAT(COUNTROWS(FILTER(U, [__S30] > 0)) + 0, "#,0", "en-US")
-			            & " | 30%+ in profitable customers: "
+			            & " | Profit on 30%+ lines, profitable customers: "
 			            & FORMAT((SUMX(FILTER(T, [__P] > 0), [__P30]) + 0) / 1000, SignedK, "en-US") & "K")
 		displayFolder: Customer Portfolio\Insight
 		lineageTag: 95d548b8-e81b-4d6a-873a-0915bdbacda9
