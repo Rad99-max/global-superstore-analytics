@@ -2,6 +2,7 @@
 
 English | [Русский](README.ru.md)
 
+[![tests](https://github.com/Rad99-max/global-superstore-analytics/actions/workflows/tests.yml/badge.svg)](https://github.com/Rad99-max/global-superstore-analytics/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white)
@@ -226,6 +227,17 @@ Answers: how is profit distributed across customers? Customers, unprofitable cus
 6. **Read-only role for Power BI (optional).** Run `sql/06_security/01_prepare_powerbi_reader.sql` with `psql`, then set the password and enable login manually as described in [docs/powerbi_reader.md](docs/powerbi_reader.md). Check with `02_verify_powerbi_reader.sql`.
 
 7. **Report.** Open `powerbi/GlobalSuperstore.pbip` in Power BI Desktop, enter database credentials when asked (Database authentication, user `powerbi_reader`) and select **Refresh**. All data sources point to `localhost:5432/sales_dwh`.
+
+### Tests
+
+Unit tests cover configuration loading and helper functions; they need no database (a guard in `tests/conftest.py` blocks any connection attempt).
+
+```powershell
+.\venv\Scripts\pip.exe install -r requirements-dev.txt
+.\venv\Scripts\python.exe -m pytest -q
+```
+
+GitHub Actions runs the same tests on every push and pull request to `main` (`.github/workflows/tests.yml`).
 
 ## Security
 

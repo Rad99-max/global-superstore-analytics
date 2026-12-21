@@ -1,2 +1,4 @@
 -r requirements.in
+-c requirements.txt
 pip-tools
+pytest

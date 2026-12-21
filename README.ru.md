@@ -2,6 +2,7 @@
 
 [English](README.md) | Русский
 
+[![tests](https://github.com/Rad99-max/global-superstore-analytics/actions/workflows/tests.yml/badge.svg)](https://github.com/Rad99-max/global-superstore-analytics/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white)
@@ -13,7 +14,7 @@
 
 ## Бизнес-задача
 
-Розничная компания продаёт 3 788 товаров в 165 странах. Продажи растут каждый год (+18,5%, +27,2% и +26,3% в 2013–2015 годах), но стандартный отчёт о продажах не отвечает на вопросы, которые нужны руководителю для решений:
+Розничная компания продаёт 3 788 наименований товаров в 165 странах. Продажи растут каждый год (+18,5%, +27,2% и +26,3% в 2013–2015 годах), но стандартный отчёт о продажах не отвечает на вопросы, которые нужны руководителю для решений:
 
 - **Где теряется прибыль?** Какие страны, товары, клиенты и уровни скидки дают убыточные продажи.
 - **Прибылен ли рост?** Растут ли прибыль и маржа вместе с продажами.
@@ -226,6 +227,17 @@ erDiagram
 6. **Роль только для чтения для Power BI (необязательно).** Выполните `sql/06_security/01_prepare_powerbi_reader.sql` через `psql`, затем задайте пароль и разрешите вход вручную, как описано в [docs/powerbi_reader.ru.md](docs/powerbi_reader.ru.md). Проверка — `02_verify_powerbi_reader.sql`.
 
 7. **Отчёт.** Откройте `powerbi/GlobalSuperstore.pbip` в Power BI Desktop, по запросу введите учётные данные базы (Database authentication, пользователь `powerbi_reader`) и нажмите **Refresh**. Все источники данных указывают на `localhost:5432/sales_dwh`.
+
+### Тесты
+
+Модульные тесты проверяют загрузку конфигурации и вспомогательные функции. База для них не нужна: предохранитель в `tests/conftest.py` блокирует любую попытку подключения.
+
+```powershell
+.\venv\Scripts\pip.exe install -r requirements-dev.txt
+.\venv\Scripts\python.exe -m pytest -q
+```
+
+GitHub Actions запускает эти тесты при каждом push и pull request в `main` (`.github/workflows/tests.yml`).
 
 ## Безопасность
 
